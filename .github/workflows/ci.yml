@@ -1,0 +1,28 @@
+name: Python CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check-solutions:
+    runs-on: ubuntu-latest
+    steps:
+      # Check out the repository so the solution checker can inspect every file.
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      # Install the exact Python version used to run solution samples.
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.9"
+
+      # Run sample cases and validate the repository's existing problem-folder layouts.
+      - name: Check solutions and folder structure
+        run: python scripts/check_solutions.py
