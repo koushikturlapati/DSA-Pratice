@@ -10,13 +10,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 SAMPLES: dict[str, list[tuple[str, str]]] = {
-    "71,A.py,": [("4\nword\nlocalization\ninternationalization\npneumonoultramicroscopicallylongword\n", "word\nl10n\ni18n\np33d\n")],
+    "71,A.py,": [("4\nword\nlocalization\ninternationalization\npneumonoultramicroscopicallylongword\n", "word\nl10n\ni18n\np34d\n")],
     "codeforces 4,A.py": [("8\n", "YES\n")],
     "Codeforces/1A/Theatre_Square.py": [("6 6 4\n", "4\n")],
     "Codeforces/4A/Watermelon.py": [("8\n", "YES\n")],
     "Codeforces/59A/Word.py": [("maTRIx\n", "MATRIX\n")],
     "Codeforces/69A/Young_Physicist.py": [("3\n3 1 7\n-5 -1 -3\n2 0 -4\n", "YES\n")],
-    "Codeforces/71A/Way_Too_Long_Words.py": [("4\nword\nlocalization\ninternationalization\npneumonoultramicroscopicallylongword\n", "word\nl10n\ni18n\np33d\n")],
+    "Codeforces/71A/Way_Too_Long_Words.py": [("4\nword\nlocalization\ninternationalization\npneumonoultramicroscopicallylongword\n", "word\nl10n\ni18n\np34d\n")],
     "Codeforces/110A/Nearly_Lucky_Number.py": [("47\n", "YES\n")],
     "Codeforces/116A/Tram.py": [("4\n0 3\n2 5\n4 2\n0 0\n", "6\n")],
     "Codeforces/158A/Next_Round.py": [("8 5\n10 9 8 7 7 7 5 5\n", "6\n")],
